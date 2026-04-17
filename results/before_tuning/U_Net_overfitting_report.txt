@@ -1,0 +1,37 @@
+============================================================
+OVERFITTING ANALYSIS REPORT: U-Net
+============================================================
+
+BEST METRICS:
+  Best Val Dice: 0.8753 (Epoch 7)
+  Best Val Acc:  0.9061 (Epoch 7)
+
+TRAINING PROGRESSION:
+  Start - Train Loss: 0.7037 -> End: 0.4824
+  Start - Val Loss:   0.6327 -> End: 0.5370
+  Start - Val Dice:   0.8429 -> End: 0.8611
+  Start - Val Acc:    0.8790 -> End: 0.8906
+
+OVERFITTING ANALYSIS:
+  Good balance!
+     Loss gap: 0.0546
+
+LEARNING CURVE ANALYSIS:
+  Validation loss is stable/decreasing
+
+ACCURACY ANALYSIS:
+  Final Train Accuracy: 0.8836
+  Final Val Accuracy:   0.8906
+  Accuracy Gap: -0.0070
+  Good accuracy balance
+
+FINAL TEST RESULTS:
+  Test Accuracy: 0.0000
+  Test Dice: 0.0000
+  Test IoU: 0.0000
+  Test F1: 0.0000
+
+Early stopping triggered at epoch 17
+
+============================================================
+Report generated: 2026-04-10 17:46:00

@@ -1,0 +1,42 @@
+============================================================
+OVERFITTING ANALYSIS REPORT: Swin-Transformer
+============================================================
+
+BEST METRICS:
+  Best Val Dice: 0.9085 (Epoch 43)
+  Best Val Acc:  0.9344 (Epoch 43)
+
+TRAINING PROGRESSION:
+  Start - Train Loss: 0.7313 -> End: 0.2876
+  Start - Val Loss:   0.6135 -> End: 0.6250
+  Start - Val Dice:   0.8441 -> End: 0.9085
+  Start - Val Acc:    0.8917 -> End: 0.9344
+
+OVERFITTING ANALYSIS:
+  WARNING: Possible overfitting!
+     Validation loss (0.6250) > Training loss (0.2876)
+     Gap: 0.3374
+  Suggestion: Increase dropout, add more augmentation, or reduce model complexity
+
+LEARNING CURVE ANALYSIS:
+  WARNING: Validation loss is increasing in last 5 epochs
+     Last 5 epochs avg: 0.5100
+     Previous 5 epochs avg: 0.4881
+  This indicates overfitting is occurring
+
+ACCURACY ANALYSIS:
+  Final Train Accuracy: 0.9337
+  Final Val Accuracy:   0.9344
+  Accuracy Gap: -0.0007
+  Good accuracy balance
+
+FINAL TEST RESULTS:
+  Test Accuracy: 0.0000
+  Test Dice: 0.0000
+  Test IoU: 0.0000
+  Test F1: 0.0000
+
+Early stopping triggered at epoch 43
+
+============================================================
+Report generated: 2026-04-10 17:45:59

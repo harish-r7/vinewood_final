@@ -1,0 +1,40 @@
+============================================================
+OVERFITTING ANALYSIS REPORT: MNet-MRF
+============================================================
+
+BEST METRICS:
+  Best Val Dice: 0.4917 (Epoch 11)
+  Best Val Acc:  0.9047 (Epoch 8)
+
+TRAINING PROGRESSION:
+  Start - Train Loss: 1.0452 -> End: 0.9655
+  Start - Val Loss:   1.2880 -> End: 1.0599
+  Start - Val Dice:   0.4900 -> End: 0.4665
+  Start - Val Acc:    0.4733 -> End: 0.8613
+
+OVERFITTING ANALYSIS:
+  Good balance!
+     Loss gap: 0.0944
+
+LEARNING CURVE ANALYSIS:
+  WARNING: Validation loss is increasing in last 5 epochs
+     Last 5 epochs avg: 1.0490
+     Previous 5 epochs avg: 1.0443
+  This indicates overfitting is occurring
+
+ACCURACY ANALYSIS:
+  Final Train Accuracy: 0.8044
+  Final Val Accuracy:   0.8613
+  Accuracy Gap: -0.0569
+  Validation accuracy higher than training - unusual but good
+
+FINAL TEST RESULTS:
+  Test Accuracy: 0.0000
+  Test Dice: 0.0000
+  Test IoU: 0.0000
+  Test F1: 0.0000
+
+Early stopping triggered at epoch 15
+
+============================================================
+Report generated: 2026-04-10 17:45:59

@@ -1,0 +1,2 @@
+model,device,batch_size,effective_batch_size,mixed_precision,epochs_trained,best_val_loss,test_accuracy,test_dice,test_iou,test_precision,test_recall,test_f1,timestamp
+DenseU-Net,cuda,4,8,True,43,0.4313624648842961,0.8966667175292968,0.8421983476479848,0.8128635809073845,0.5023237442970276,0.4012117791424195,0.408864786028862,2026-04-10 16:37:19

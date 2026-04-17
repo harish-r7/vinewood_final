@@ -1,0 +1,2 @@
+model,device,batch_size,effective_batch_size,mixed_precision,epochs_trained,best_val_loss,test_accuracy,test_dice,test_iou,test_precision,test_recall,test_f1,timestamp
+M-Net,cuda,4,8,True,24,0.49008261794845265,0.8842852274576823,0.8304620789488156,0.7971204988410076,0.48445759097735086,0.3875622865557671,0.3971285171806812,2026-04-10 14:38:11

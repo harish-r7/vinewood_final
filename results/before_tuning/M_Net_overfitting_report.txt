@@ -1,0 +1,39 @@
+============================================================
+OVERFITTING ANALYSIS REPORT: M-Net
+============================================================
+
+BEST METRICS:
+  Best Val Dice: 0.8759 (Epoch 17)
+  Best Val Acc:  0.9151 (Epoch 17)
+
+TRAINING PROGRESSION:
+  Start - Train Loss: 0.8062 -> End: 0.4425
+  Start - Val Loss:   0.7079 -> End: 0.5694
+  Start - Val Dice:   0.6846 -> End: 0.8502
+  Start - Val Acc:    0.8677 -> End: 0.8855
+
+OVERFITTING ANALYSIS:
+  WARNING: Possible overfitting!
+     Validation loss (0.5694) > Training loss (0.4425)
+     Gap: 0.1270
+  Suggestion: Increase dropout, add more augmentation, or reduce model complexity
+
+LEARNING CURVE ANALYSIS:
+  Validation loss is stable/decreasing
+
+ACCURACY ANALYSIS:
+  Final Train Accuracy: 0.8890
+  Final Val Accuracy:   0.8855
+  Accuracy Gap: 0.0035
+  Good accuracy balance
+
+FINAL TEST RESULTS:
+  Test Accuracy: 0.0000
+  Test Dice: 0.0000
+  Test IoU: 0.0000
+  Test F1: 0.0000
+
+Early stopping triggered at epoch 24
+
+============================================================
+Report generated: 2026-04-10 17:45:59

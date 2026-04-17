@@ -1,0 +1,2 @@
+model,device,batch_size,effective_batch_size,mixed_precision,epochs_trained,best_val_loss,test_accuracy,test_dice,test_iou,test_precision,test_recall,test_f1,timestamp
+Swin-Transformer,cuda,4,8,True,43,0.4160503393659989,0.9350601196289062,0.9046805053949356,0.869361874361833,0.5360762656728426,0.4649362450838089,0.4713469251990318,2026-04-10 15:56:37

@@ -1,0 +1,39 @@
+============================================================
+OVERFITTING ANALYSIS REPORT: DenseU-Net
+============================================================
+
+BEST METRICS:
+  Best Val Dice: 0.8874 (Epoch 36)
+  Best Val Acc:  0.9271 (Epoch 37)
+
+TRAINING PROGRESSION:
+  Start - Train Loss: 0.7669 -> End: 0.2641
+  Start - Val Loss:   0.6260 -> End: 0.4725
+  Start - Val Dice:   0.8448 -> End: 0.8847
+  Start - Val Acc:    0.8904 -> End: 0.9229
+
+OVERFITTING ANALYSIS:
+  WARNING: Possible overfitting!
+     Validation loss (0.4725) > Training loss (0.2641)
+     Gap: 0.2084
+  Suggestion: Increase dropout, add more augmentation, or reduce model complexity
+
+LEARNING CURVE ANALYSIS:
+  Validation loss is stable/decreasing
+
+ACCURACY ANALYSIS:
+  Final Train Accuracy: 0.9353
+  Final Val Accuracy:   0.9229
+  Accuracy Gap: 0.0124
+  Good accuracy balance
+
+FINAL TEST RESULTS:
+  Test Accuracy: 0.0000
+  Test Dice: 0.0000
+  Test IoU: 0.0000
+  Test F1: 0.0000
+
+Early stopping triggered at epoch 43
+
+============================================================
+Report generated: 2026-04-10 17:45:59

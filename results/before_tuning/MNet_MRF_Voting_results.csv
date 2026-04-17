@@ -1,0 +1,2 @@
+model,device,batch_size,effective_batch_size,mixed_precision,epochs_trained,best_val_loss,test_accuracy,test_dice,test_iou,test_precision,test_recall,test_f1,timestamp
+MNet-MRF-Voting,cuda,4,8,True,10,1.0421119304498037,0.8764579264322917,0.3389153324449888,0.2955699689013095,0.39891320424775284,0.3902580739185214,0.3389151224369804,2026-04-10 17:42:41

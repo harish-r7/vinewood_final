@@ -1,0 +1,2 @@
+model,device,batch_size,effective_batch_size,mixed_precision,epochs_trained,best_val_loss,test_accuracy,test_dice,test_iou,test_precision,test_recall,test_f1,timestamp
+AttentionU-Net,cuda,4,8,True,14,0.5035102501822014,0.8774942016601562,0.7980320281535387,0.7654569222033024,0.5655837939182917,0.3324076221138239,0.364698498994112,2026-04-10 17:06:49
